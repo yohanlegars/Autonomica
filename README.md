@@ -8,6 +8,25 @@
   An open-source workbench for autonomy engineering.
 </p>
 
+## About
+
+Autonomica is an open-source, local-first project exploring how these scientific and software engineering workflows can be connected within a unified workbench for autonomy engineering.
+
+Rather than replacing existing robotics tools, Autonomica aims to integrate them around a shared engineering context.
+
+The intended capabilities include:
+
+- **Engineering context:** Organize knowledge about vehicle architecture, sensors, calibration, coordinate frames, dynamics and operational constraints.
+- **Scientific canvas:** Explore mathematical models, sketch geometric representations, derive equations and annotate observations using a desktop or tablet.
+- **Research workspace:** Organize scientific literature, hypotheses, assumptions and engineering investigations.
+- **Scientific laboratory:** Execute Python experiments, analyze measurements, visualize results and compare algorithmic approaches.
+- **Recording management:** Organize ROS bags and MCAP recordings, annotate observations and reference relevant time intervals.
+- **Tool orchestration:** Launch existing development, visualization, scientific and simulation tools within the appropriate engineering context.
+- **Centralized playback:** Coordinate recording playback and temporal context across compatible robotics visualization tools.
+- **Scenario management:** Organize operational scenarios, launch simulations and preserve experimental results.
+- **Git integration:** Associate investigations and experiments with specific software branches, commits and configurations.
+- **AI-assisted research:** Support mathematical reasoning, literature exploration, hypoth
+
 ## Motivation
 
 Developing autonomous vehicles for harsh and unstructured environments, such as maritime and subsea operations, mining, underground exploration, forestry and planetary exploration, presents particular challenges for autonomy engineers.
@@ -72,24 +91,7 @@ Keeping this knowledge organized, up to date and accessible to both engineers an
 
 One of the motivations behind Autonomica is to explore practical ways of organizing this context alongside existing engineering tools and workflows.
 
-## About Autonomica
-
-Autonomica is an open-source, local-first project exploring how these scientific and software engineering workflows can be connected within a unified workbench for autonomy engineering.
-
-Rather than replacing existing robotics tools, Autonomica aims to integrate them around a shared engineering context.
-
-The intended capabilities include:
-
-- **Engineering context:** Organize knowledge about vehicle architecture, sensors, calibration, coordinate frames, dynamics and operational constraints.
-- **Scientific canvas:** Explore mathematical models, sketch geometric representations, derive equations and annotate observations using a desktop or tablet.
-- **Research workspace:** Organize scientific literature, hypotheses, assumptions and engineering investigations.
-- **Scientific laboratory:** Execute Python experiments, analyze measurements, visualize results and compare algorithmic approaches.
-- **Recording management:** Organize ROS bags and MCAP recordings, annotate observations and reference relevant time intervals.
-- **Tool orchestration:** Launch existing development, visualization, scientific and simulation tools within the appropriate engineering context.
-- **Centralized playback:** Coordinate recording playback and temporal context across compatible robotics visualization tools.
-- **Scenario management:** Organize operational scenarios, launch simulations and preserve experimental results.
-- **Git integration:** Associate investigations and experiments with specific software branches, commits and configurations.
-- **AI-assisted research:** Support mathematical reasoning, literature exploration, hypothesis evaluation and experimental design.
+esis evaluation and experimental design.
 
 ## Philosophy
 
