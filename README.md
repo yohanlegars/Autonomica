@@ -87,16 +87,7 @@ Autonomica is guided by a few principles:
 
 The ambition is not only to improve the autonomy development workflow, but also to create an environment that encourages engineers to continuously deepen their understanding of the systems they develop.
 
-## Developer experience
-
-The envisioned workflow is to open an existing autonomy engineering workspace directly from the terminal:
-
-```bash
-cd ~/work/autonomy-engineering
-autonomica .
-```
-
-From there, engineers would be able to access their production repositories, engineering context, research, scientific investigations, recorded datasets, simulation scenarios and preferred development tools.
+From there, autonomy engineers would be able to access their production repositories, engineering context, research, scientific investigations, recorded datasets, simulation scenarios and preferred development tools.
 
 ## Project status
 
