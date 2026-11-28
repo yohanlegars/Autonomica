@@ -53,6 +53,25 @@ Connecting a mathematical derivation to an algorithm implementation, a particula
 
 Preserving the reasoning and knowledge acquired throughout an investigation can be equally challenging.
 
+### Engineering context management
+
+With the growing adoption of agent-assisted development, project instruction files, structured documentation and knowledge repositories are becoming part of the engineering workflow.
+
+In the context of autonomous vehicles, useful project knowledge may include:
+
+- Sensor specifications, measurement characteristics and calibration.
+- Coordinate frames, transformations and timing conventions.
+- Vehicle dynamics and operational constraints.
+- Environmental conditions and assumptions.
+- Mathematical models and algorithmic assumptions.
+- Previous investigations, experimental results and engineering decisions.
+
+This information is often scattered across source code repositories, scientific notebooks, research papers, diagrams, recorded datasets, simulation configurations and conversations.
+
+Keeping this knowledge organized, up to date and accessible to both engineers and AI agents can be challenging, particularly as a project evolves.
+
+One of the motivations behind Autonomica is to explore practical ways of organizing this context alongside existing engineering tools and workflows.
+
 ## About Autonomica
 
 Autonomica is an open-source, local-first project exploring how these scientific and software engineering workflows can be connected within a unified workbench for autonomy engineering.
