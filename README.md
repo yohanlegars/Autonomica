@@ -10,28 +10,25 @@
 
 ## About
 
-Developing autonomous systems involves a combination of
-software engineering, mathematics, sensor data analysis,
-scientific research, simulation and experimentation.
+Developing autonomous systems for harsh and unstructured environments presents unique engineering challenges. From maritime and subsea robotics to mining, underground exploration, forestry and remote environments, autonomous vehicles must operate under complex, uncertain and often poorly characterized conditions.
 
-These activities often span multiple tools, repositories,
-research papers, notebooks and recorded datasets, making
-it difficult to maintain a coherent engineering context.
+In these domains, annotated datasets can be scarce, existing algorithms may not generalize well, and real-world experimentation is often costly and difficult. Engineering solutions frequently require a combination of sensor physics, mathematical modeling, scientific research and empirical investigation.
 
-Autonomica is an open-source, local-first project exploring
-how these workflows can be brought together into a unified
-engineering environment.
+These activities span multiple tools, repositories, research papers, notebooks and recorded datasets, making it difficult to maintain a coherent engineering context.
 
-The goal is to complement existing tools while providing
-a dedicated space for scientific reasoning, experimentation,
-engineering knowledge and AI-assisted research.
+Autonomica is an open-source, local-first project exploring how these workflows can be brought together into a unified engineering environment.
 
-Autonomica is particularly motivated by the challenges of
-developing autonomous systems in unstructured environments,
-where annotated datasets, established methods and specialized
-research resources may be limited.
+The goal is to complement existing tools while providing a dedicated space for scientific reasoning, mathematical exploration, data analysis, experimentation, simulation and AI-assisted research.
+
+## Philosophy
+
+- Understand the physical system and its operating environment.
+- Encourage scientific curiosity and first-principles reasoning.
+- Make experimentation and engineering decisions reproducible.
+- Preserve engineering knowledge alongside source code.
+- Integrate existing tools rather than replace them.
+- Use AI as a research collaborator while keeping the engineer in control.
 
 ## Project status
 
-Autonomica is currently in the early stages of design
-and development.
+Autonomica is currently in the early stages of design and development.
