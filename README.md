@@ -1,19 +1,37 @@
 <p align="center">
-  <img src="assets/logo.svg"
-       width="140"
-       alt="Autonomica">
+  <img src="assets/logo.svg" width="140" alt="Autonomica">
 </p>
 
 <h1 align="center">Autonomica</h1>
 
 <p align="center">
-  The open-source workbench for autonomy engineering.
+  An open-source workbench for autonomy engineering.
 </p>
 
-Autonomy engineers are not just software developers. They are also researchers who must understand complex physical phenomena, develop mathematical models and experimentally validate algorithms in unpredictable environments.
+## About
 
-Autonomica is an open-source, local-first, AI-assisted engineering workbench that connects scientific reasoning, sensor data, mathematics, experimentation, production code and simulation in one coherent environment.
+Developing autonomous systems involves a combination of
+software engineering, mathematics, sensor data analysis,
+scientific research, simulation and experimentation.
 
-Instead of simply helping engineers write code faster, Autonomica helps them understand what code needs to be written, why it should work and how to establish whether it actually does.
+These activities often span multiple tools, repositories,
+research papers, notebooks and recorded datasets, making
+it difficult to maintain a coherent engineering context.
 
-Our mission is to put a scientific research laboratory on every autonomy engineer's workstation.
+Autonomica is an open-source, local-first project exploring
+how these workflows can be brought together into a unified
+engineering environment.
+
+The goal is to complement existing tools while providing
+a dedicated space for scientific reasoning, experimentation,
+engineering knowledge and AI-assisted research.
+
+Autonomica is particularly motivated by the challenges of
+developing autonomous systems in unstructured environments,
+where annotated datasets, established methods and specialized
+research resources may be limited.
+
+## Project status
+
+Autonomica is currently in the early stages of design
+and development.
